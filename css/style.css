@@ -1,0 +1,10 @@
+/* Enter your custom styles here */
+.customBorder {
+    border: 1px solid #989c9c;
+    border-right: 1px solid #989c9c;
+    padding: 10px;
+    border-radius: None;
+    background-color: #c8e5f3;
+    display: flex;
+    box-sizing: content-box;
+}
